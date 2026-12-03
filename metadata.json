@@ -1,0 +1,6 @@
+{
+  "name": "GreenCart",
+  "description": "Eco-friendly online grocery portal with real MongoDB persistence, live product sync, and role-based Admin, Store Manager, and Customer dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
